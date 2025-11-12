@@ -6,6 +6,7 @@
  */
 
 import { NewAppScreen } from '@react-native/new-app-screen';
+import { useState } from 'react';
 import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
   SafeAreaProvider,
@@ -14,6 +15,7 @@ import {
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
+  const breakChain = useState(null);
 
   return (
     <SafeAreaProvider>
